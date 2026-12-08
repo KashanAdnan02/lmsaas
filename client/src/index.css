@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* CohortDesk design tokens — shared by every page */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Surfaces */
+  --color-canvas: #f7f6f3;
+  --color-surface: #ffffff;
+  --color-subtle: #fbfaf8;
+  --color-chip: #f0eee9;
+  --color-track: #eeece7;
+  --color-paper: #fffdf8;
+  --color-paper-bg: #efede7;
+
+  /* Lines */
+  --color-line: #e4e2dc;
+  --color-line-soft: #eeece7;
+  --color-line-faint: #f2f0ec;
+  --color-field: #d6d3cb;
+  --color-handle: #b5b2aa;
+
+  /* Text */
+  --color-ink: #1a1a18;
+  --color-ink-2: #3d3c39;
+  --color-ink-3: #4a4945;
+  --color-muted: #5f5e5a;
+  --color-faint: #8c8a84;
+
+  /* Brand */
+  --color-brand: #1f3a5f;
+  --color-brand-dark: #132840;
+  --color-brand-soft: #e8edf4;
+  --color-brand-tint: #f3f6fa;
+  --color-brand-fg: #dce3ec;
+  --color-brand-fg-2: #b9c5d4;
+
+  /* Status */
+  --color-ok: #1f5a3a;
+  --color-ok-soft: #e6f0ea;
+  --color-warn: #7a4e00;
+  --color-warn-ink: #5c3b00;
+  --color-warn-soft: #fbf1de;
+  --color-warn-line: #f0ddb5;
+  --color-late: #c9873a;
+  --color-bad: #93321f;
+  --color-bad-soft: #f8e7e3;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+  a {
+    @apply text-brand;
+  }
+  a:hover {
+    @apply text-brand-dark;
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--color-brand);
+  }
+}

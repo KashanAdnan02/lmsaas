@@ -1,0 +1,8 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "client", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 5173 },
+    { "name": "server", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "../server", "run", "dev"], "port": 4000 },
+    { "name": "testlink", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "C:/Users/AA/AppData/Local/Temp/claude/d5a16f6e8025ab2e/995e9de2-98cd-42c7-8f08-b2df10819059/scratchpad/testlink/testlink", "run", "dev"], "port": 3000 }
+  ]
+}
